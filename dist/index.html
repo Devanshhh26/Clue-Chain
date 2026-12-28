@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <meta name="theme-color" content="#faf4e6" />
+    <meta name="color-scheme" content="light" />
+    <title>ClueChain</title>
+    <!-- Official YouTube Playables SDK — MUST load before any game code -->
+    <script src="https://www.youtube.com/game_api/v1"></script>
+    <style>
+      /* Critical inline shell styles for instant first frame */
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #faf4e6;
+        color: #281811;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        overflow: hidden;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+      #boot-splash {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        background-color: #faf4e6;
+        background-image:
+          linear-gradient(to right, rgba(40, 24, 17, 0.05) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(40, 24, 17, 0.05) 1px, transparent 1px);
+        background-size: 24px 24px;
+        z-index: 9999;
+        transition: opacity 220ms ease;
+      }
+      #boot-splash.hidden {
+        opacity: 0;
+        pointer-events: none;
+      }
+      .boot-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 24px 32px;
+        background: #fffdf8;
+        border: 3px solid #281811;
+        border-radius: 22px;
+        box-shadow: 5px 5px 0 #281811;
+      }
+      .boot-mark {
+        width: 60px;
+        height: 60px;
+      }
+      .boot-title {
+        font-family: "Arial Rounded MT Bold", "Trebuchet MS", system-ui, sans-serif;
+        font-size: 24px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        color: #281811;
+      }
+      .boot-bar {
+        width: 124px;
+        height: 10px;
+        border-radius: 999px;
+        background: #f3ead4;
+        border: 2px solid #281811;
+        overflow: hidden;
+      }
+      .boot-bar-fill {
+        width: 48%;
+        height: 100%;
+        border-radius: 999px;
+        background: #fbb026;
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/cluechain-Bo2IfNvL.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DIPMzVIc.css">
+  </head>
+  <body>
+    <div id="boot-splash" aria-label="Loading ClueChain">
+      <div class="boot-card">
+        <svg class="boot-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect x="5" y="18" width="32" height="28" rx="14" fill="#fbb026" stroke="#281811" stroke-width="4" />
+          <rect x="13" y="26" width="16" height="12" rx="6" fill="#fffdf8" stroke="#281811" stroke-width="3" />
+          <rect x="27" y="18" width="32" height="28" rx="14" fill="#7da636" stroke="#281811" stroke-width="4" />
+          <rect x="35" y="26" width="16" height="12" rx="6" fill="#fffdf8" stroke="#281811" stroke-width="3" />
+          <circle cx="32" cy="32" r="5" fill="#be2e2a" stroke="#281811" stroke-width="2.5" />
+        </svg>
+        <div class="boot-title">ClueChain</div>
+        <div class="boot-bar"><div class="boot-bar-fill"></div></div>
+      </div>
+    </div>
+    <div id="app"></div>
+  </body>
+</html>
