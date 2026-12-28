@@ -145,6 +145,9 @@ for (const p of ALL_PUZZLES) {
       if (answerRegex.test(clue)) {
         warnings.push(`[${p.id}] Clue ${i + 1} may reveal the exact answer "${p.answer}": "${clue}"`);
       }
+      if (/\b(?:starts?|begins?)\s+with\s+(?:the\s+)?letter\b|\bfirst\s+letter\s+is\b/i.test(clue)) {
+        warnings.push(`[${p.id}] Clue ${i + 1} redundantly states starting letter: "${clue}"`);
+      }
     }
   }
 
